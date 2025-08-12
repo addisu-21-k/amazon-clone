@@ -1,0 +1,39 @@
+.lower_header {
+    background-color: #232f3e;
+    /* Amazon dark blue */
+    padding: 8px 20px;
+}
+
+.nav_list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: 14px;
+}
+
+.nav_list li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.nav_list li:hover {
+    background-color: #37475a;
+    /* Slightly lighter blue on hover */
+    border-radius: 2px;
+}
+
+.menu_item p {
+    margin: 0;
+}
+
+.menu_icon {
+    font-size: 20px;
+}

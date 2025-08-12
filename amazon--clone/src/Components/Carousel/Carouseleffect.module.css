@@ -1,0 +1,44 @@
+/* Container for the carousel */
+.carousel-wrapper {
+    max-width: 100%;
+    /* max width for desktop */
+    margin:auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+/* Style the carousel images */
+.carousel-wrapper img {
+    width: 100%;
+    height: 90vh;
+    /* fixed height, adjust as needed */
+    object-fit: cover;
+    /* crop to fill nicely */
+    transition: transform 0.5s ease;
+    border-radius: 12px;
+}
+
+/* Add subtle zoom effect on hover */
+.carousel-wrapper img:hover {
+    transform: scale(1.05);
+}
+
+/* Optional: adjust the arrow buttons */
+.carousel .control-arrow {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.carousel .control-arrow:hover {
+    opacity: 1;
+}
+
+/* Hide thumbnails container (if any) */
+.carousel .thumbs-wrapper {
+    display: none;
+}

@@ -1,0 +1,136 @@
+.header_container {
+    background-color: #131921;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 15px;
+    color: white;
+}
+
+.logo_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 100px;
+    object-fit: contain;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.location_icon {
+    color: #fff;
+}
+
+.location_text {
+    font-size: 12px;
+    color: #ccc;
+    margin: 0;
+}
+
+.location_country {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+    max-width: 600px;
+}
+
+.search_select {
+    padding: 8px;
+    border: none;
+    background-color: #f3f3f3;
+    font-size: 14px;
+}
+
+.search_input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    outline: none;
+}
+
+.search_button {
+    background-color: #febd69;
+    border: none;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.right_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.flag_container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.flag {
+    width: 25px;
+    height: 18px;
+    object-fit: cover;
+}
+
+.lang_select {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+}
+
+.account,
+.orders {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+}
+
+.account p,
+.orders p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.account span,
+.orders span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    position: relative;
+    text-decoration: none;
+    color: white;
+}
+
+.cart_count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background-color: #f08804;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+    color: black;
+}

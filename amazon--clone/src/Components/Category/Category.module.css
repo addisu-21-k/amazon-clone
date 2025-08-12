@@ -1,0 +1,7 @@
+.Category_Container{
+    position: relative;
+    top:-5px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    place-items: center;
+}
