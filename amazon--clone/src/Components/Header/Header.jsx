@@ -1,4 +1,5 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import { Link } from 'react-router-dom';
 import logo from '../../../public/pngimamazon_logo1.png'
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import AddLocationIcon from '@mui/icons-material/AddLocation';
@@ -6,18 +7,23 @@ import SearchIcon from '@mui/icons-material/Search';
 import Classes from './Header.module.css';
 import flag from '../../assets/flag.jfif'
 import LowerHeader from '../LowerHeader/LowerHeader';
+import { DataContext } from '../../DataProvider/DataProvider';
 
 function Header() {
+
+  const [state,dispatch]=useContext(DataContext)
+  console.log(state)
+      
   return (
-    <>
+    <div className={Classes.fixed}>
 
     <header className={Classes.header_container}>
       
       {/* Logo + Location */}
       <div className={Classes.logo_container}>
-        <a href="">
+        <Link to="/">
           <img src={logo} alt="amazon logo" className={Classes.logo} />
-        </a>
+        </Link>
         <div className={Classes.location}>
           <span className={Classes.location_icon}>
             <AddLocationIcon />
@@ -52,26 +58,26 @@ function Header() {
         </div>
 
         {/* Account */}
-        <a href="" className={Classes.account}>
+        <Link to="/auth" className={Classes.account}>
           <p>Hello, Sign in</p>
           <span>Account & Lists</span>
-        </a>
+        </Link>
 
         {/* Orders */}
-        <a href="" className={Classes.orders}>
+        <Link to="/orders" className={Classes.orders}>
           <p>Returns</p>
           <span>& Orders</span>
-        </a>
+        </Link>
 
         {/* Cart */}
-        <a href="" className={Classes.cart}>
+        <Link to="/cart" className={Classes.cart}>
           <ShoppingCartIcon />
-          <span className={Classes.cart_count}>0</span>
-        </a>
+          <span className={Classes.cart_count}>{state?.basket?.length}</span>
+        </Link>
       </div>
     </header>
     <LowerHeader/>
-    </>
+    </div>
   )
 }
 

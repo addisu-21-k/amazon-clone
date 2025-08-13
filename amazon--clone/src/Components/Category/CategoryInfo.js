@@ -19,8 +19,8 @@ export const CategoryImage=[
         image:'https://media.istockphoto.com/id/864505242/photo/mens-clothing-and-personal-accessories.jpg?s=612x612&w=0&k=20&c=TaJuW3UY9IZMijRrj1IdJRwd6iWzXBlrZyQd1uyBzEY='
      },
      {
-        title:'electronics',
-        name:'electronics',
+        title:`women's clothing`,
+        name:`women's clothing`,
         image:`https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ26E9y5ajAvjq6imntUij_MuROQVFvWjX4KQ&s`
      }
 ]
