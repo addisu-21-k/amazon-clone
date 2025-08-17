@@ -1,0 +1,123 @@
+.authSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f3f3f3;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.authLogoLink {
+    margin-bottom: 20px;
+}
+
+.authLogo {
+    width: 120px;
+    cursor: pointer;
+}
+
+.authContainer {
+    background-color: #fff;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.authTitle {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.authForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.authFormGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.authLabel {
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.authInput {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border 0.2s;
+}
+
+.authInput:focus {
+    border-color: #f90;
+    outline: none;
+}
+
+.authBtnSignin {
+    width: 100%;
+    padding: 12px;
+    background-color: #f0c14b;
+    border: 1px solid #a88734;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.authBtnSignin:hover {
+    background-color: #e2b33c;
+}
+
+.authText {
+    font-size: 12px;
+    color: #555;
+    margin: 20px 0 10px 0;
+    line-height: 1.4;
+}
+
+.authBtnCreate {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #e7e9ec;
+    border: 1px solid #a6a6a6;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.authBtnCreate:hover {
+    background-color: #d5d7da;
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+    .authContainer {
+        padding: 30px 20px;
+    }
+
+    .authInput {
+        font-size: 14px;
+    }
+
+    .authBtnSignin {
+        font-size: 14px;
+    }
+
+    .authBtnCreate {
+        font-size: 13px;
+    }
+}

@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
 import { Link } from 'react-router-dom';
-import logo from '../../../public/pngimamazon_logo1.png'
+import logo from '../../../public/amazon-logo-black.jpg'
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import AddLocationIcon from '@mui/icons-material/AddLocation';
 import SearchIcon from '@mui/icons-material/Search';
@@ -8,11 +8,15 @@ import Classes from './Header.module.css';
 import flag from '../../assets/flag.jfif'
 import LowerHeader from '../LowerHeader/LowerHeader';
 import { DataContext } from '../../DataProvider/DataProvider';
-
+import {auth} from '../../Utility/firebase'
+import { signOut } from 'firebase/auth';
 function Header() {
 
-  const [state,dispatch]=useContext(DataContext)
-  console.log(state)
+  const [state,dispatch]=useContext(DataContext);
+  const {user,basket}=state;
+  const total=basket?.reduce((sum,item)=>{
+    return item.amount + sum
+  },0);
       
   return (
     <div className={Classes.fixed}>
@@ -58,9 +62,26 @@ function Header() {
         </div>
 
         {/* Account */}
-        <Link to="/auth" className={Classes.account}>
-          <p>Hello, Sign in</p>
-          <span>Account & Lists</span>
+        <Link to={!user && "/auth"} className={Classes.account}>
+        {
+          user?(
+            <>
+            <p>Hello, {user?.email?.split("@")[0]}</p>
+            <span onClick={()=>auth.signOut()}>sign out</span>
+            </>
+            
+            
+          ):
+          (
+            <>
+             <p>Hello, Sign in</p>
+            <span>Account & Lists</span>
+            </>
+         
+          )
+        }
+          
+          
         </Link>
 
         {/* Orders */}
@@ -72,7 +93,7 @@ function Header() {
         {/* Cart */}
         <Link to="/cart" className={Classes.cart}>
           <ShoppingCartIcon />
-          <span className={Classes.cart_count}>{state?.basket?.length}</span>
+          <span className={Classes.cart_count}>{total}</span>
         </Link>
       </div>
     </header>
